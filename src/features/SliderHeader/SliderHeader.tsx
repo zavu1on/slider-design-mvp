@@ -21,7 +21,7 @@ import { useAlignActionStore } from '@/entities/canvas';
 import { useIsMobile, useRichTextStore } from '@/shared/lib';
 import { type HeaderSection, HeaderSections } from './ui';
 
-const HEADER_RIGHT: HeaderSection[] = [
+export const HEADER_RIGHT: HeaderSection[] = [
   {
     name: 'Formatting',
     group: [
@@ -66,7 +66,7 @@ const HEADER_RIGHT: HeaderSection[] = [
   },
 ];
 
-const HEADER_LEFT: HeaderSection[] = [
+export const HEADER_LEFT: HeaderSection[] = [
   {
     name: 'Layers',
     group: [

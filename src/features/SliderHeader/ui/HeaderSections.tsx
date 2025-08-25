@@ -32,6 +32,7 @@ export const HeaderSections: FC<{ sections: HeaderSection[] }> = ({
         >
           {group.map(({ action, icon: Icon }) => (
             <Icon
+              data-testid={Icon.displayName}
               key={Icon.displayName}
               className="cursor-pointer"
               onClick={action}

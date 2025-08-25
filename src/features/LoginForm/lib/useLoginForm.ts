@@ -1,3 +1,5 @@
+'use client';
+
 import { useState } from 'react';
 import { yupResolver } from '@hookform/resolvers/yup';
 import { signIn } from 'next-auth/react';
