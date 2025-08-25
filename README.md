@@ -22,8 +22,47 @@ The project follows a clean FSD architecture and provides a highly optimized edi
 
 ## 🔮 Roadmap
 
-- OAuth authentication
-- Presentation templates
+### 🌎 Global
+
+- [ ] Replace authentication with OAuth and store tokens in DB
+- [ ] Add presentation templates
+
+### 🧪 Tests
+
+#### Unit
+
+**Shared**
+
+- [x] getTargetId
+- [x] RichTextEditor
+- [x] stringToStyle
+- [x] Card
+- [x] Form
+
+**Features**
+
+- [x] SliderHeader
+- [ ] ImageLoader
+- [ ] ElementEditor
+- [ ] ProjectNameInput
+- [ ] SlidePresenter
+
+**Entities**
+
+- [ ] TextViewer
+- [ ] RenderElement
+
+#### Integration
+
+- [ ] SlideEditor (Canvas)
+- [ ] SlideDetail (EditorSidebar)
+
+#### E2E
+
+- [ ] Login
+- [ ] Add new slide
+- [ ] Canvas editing
+- [ ] View final presentation
 
 ## 🚀 Getting Started
 
