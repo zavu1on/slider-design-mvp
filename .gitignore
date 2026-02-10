@@ -51,3 +51,6 @@ todo.md
 # media files
 public/upload
 public/preview
+
+# vscode
+.vscode/

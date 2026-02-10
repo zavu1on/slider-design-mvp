@@ -1,7 +1,7 @@
 version: '3.7'
 
 services:
-  postgres:
+  slider-design-postgres:
     image: postgres:15
     restart: always
     env_file: .env
